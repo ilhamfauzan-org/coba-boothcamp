@@ -1,11 +1,11 @@
-# Hari 1 - Pengenalan
+# Hari 1 - Pengenalan HR
 
-Catatan materi bootcamp hari pertama.
+Catatan materi bootcamp HR hari pertama.
 
 ## Topik
-- Pengenalan bootcamp
-- Setup environment
-- Perkenalan tools yang akan dipakai
+- Pengenalan fungsi & peran HR (Human Resources)
+- Ruang lingkup HR: rekrutmen, pelatihan & pengembangan, employee relations, payroll & benefit
+- Perkenalan tools/sistem yang biasa dipakai HR (HRIS, ATS, dll)
 
 ## Catatan
-Tulis ringkasan materi, contoh kode, atau referensi di sini.
+Tulis ringkasan materi, studi kasus, atau referensi HR di sini.
